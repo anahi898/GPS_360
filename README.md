@@ -7,7 +7,7 @@ muestra en un mapa.
 | (nombre)                    | @usuario          | Inicio y Menú |
 | (nombre)                    | @usuario          | Captura |
 | (nombre)                    | @usuario          | Lista de trayectos |
-| (nombre)                    | @usuario          | Mapa |
+| Cedric Gutiérrez Bolaños    | Ced29             | Mapa                   |
 | Dulce Anahi Gutiérrez Pérez | anahi898          | Bienvenida y Acerca de |
 ## Mejoras de la versión 2.0
 (Cada integrante agrega aquí sus mejoras)
@@ -26,4 +26,18 @@ muestra en un mapa.
   <img src="capturas/acerca_opcion_acerca_menu.png.jpeg" width="220" alt="Acerca de" />
   <img src="capturas/acerca_tarjetas.png.jpeg" width="220" alt="Tarjetas" />
 </p>
----------------------------------
+----------------------------------------------
+** Mapa **
+- Línea de trayecto con borde
+- Puntos intermedios en la ruta
+- Panel de resumen sobre el mapa
+- Barra superior azul con titulo
+--------------Modulo 4. Mapa-----------------
+<p>
+  <img src="capturas/linea_con_borde.jpeg" width="220" alt="Línea de trayecto con borde" />
+  <img src="capturas/puntos_intermedios.jpeg" width="220" alt="Puntos intermedios en la ruta" />
+  <img src="capturas/panel_de_resumen.jpeg" width="220" alt="Panel de resumen sobre el mapa" />
+  <img src="capturas/barra_superior_azul.jpeg" width="220" alt="Barra superior azul con título" />
+</p>
+  
+
