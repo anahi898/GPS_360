@@ -51,12 +51,13 @@ muestra en un mapa.
   <img src="capturas/icono_per.jpeg" width="220" alt="Ícono personalizado de la app" />
   <img src="capturas/encabezado.jpeg" width="220" alt="Encabezado de bienvenida en el menú" />
 </p>
-------------Modulo 2. Captura-----------------
-
-
-
-
-
+------------Modulo 2. Captura------------
+<p>
+  <img src="capturas/captura_tarjeta.png" width="220" alt="Diseño de tarjeta para el nombre del trayecto" />
+  <img src="capturas/captura_boton.jpeg" width="220" alt="El botón de captura cambia de color según el estado" />
+  <img src="capturas/captura_simbolo_alerta.jpeg" width="220" alt="Simbolo alerta" />
+  <img src="capturas/captura_puntos.png" width="220" alt="Tarjeta destacada para los puntos" />
+</p>
 ------------Modulo 3. Lista de trayectos------
 <p>
   <img src="capturas/Lista_Inicio.png" width="220" alt="Inicio" />
