@@ -22,6 +22,7 @@ muestra en un mapa.
 - El botón de captura cambia de color según el estado
 - Aviso de captura en curso rediseñado
 - Estado de la captura en una tarjeta destacada
+
 **3. Lista de trayectos**
 - Lista de trayectos con ícono y chip de puntos
 - Fecha legible
