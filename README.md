@@ -32,6 +32,7 @@ muestra en un mapa.
 - Puntos intermedios en la ruta
 - Panel de resumen sobre el mapa
 - Barra superior azul con titulo
+##Capturas de pantalla
 --------------Modulo 4. Mapa-----------------
 <p>
   <img src="capturas/linea_con_borde.jpeg" width="220" alt="Línea de trayecto con borde" />
