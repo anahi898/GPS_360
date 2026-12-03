@@ -3,13 +3,19 @@ App Android que registra trayectos con GPS, los guarda en un servidor y los
 muestra en un mapa.
 ## Integrantes y módulos
 | Integrante                  | Usuario de GitHub | Módulo |
-|-----------------------------|-------------------|---|
-| (nombre)                    | @usuario          | Inicio y Menú |
-| Alexis Ojeda Arellano       | 3525130461-code   | Captura |
-| (nombre)                    | @usuario          | Lista de trayectos |
-| Cedric Gutiérrez Bolaños    | Ced29             | Mapa                   |
-| Dulce Anahi Gutiérrez Pérez | anahi898          | Bienvenida y Acerca de |
+|-----------------------------|-----------|---|
+| Diego Lucas Juarez Gamboa   | 3525130295-beep         | Inicio y Menú |
+| Alexis Ojeda Arellano       | 3525130461-code | Captura |
+| (nombre)                    | @usuario  | Lista de trayectos |
+| Cedric Gutiérrez Bolaños    | Ced29     | Mapa                   |
+| Dulce Anahi Gutiérrez Pérez | anahi898  | Bienvenida y Acerca de |
 ## Mejoras de la versión 2.0
+
+**1.Inicio y Menú**
+- Login rediseñado con logo y campos con borde
+- Menú principal con tarjetas e íconos
+- Ícono personalizado de la app
+- Encabezado de bienvenida en el menú
 
 **2.Captura**
 - Formulario del nombre del trayecto en una tarjeta
@@ -29,7 +35,13 @@ muestra en un mapa.
 - Opción Acerca de en el menú principal
 - Tarjetas con los integrantes del equipo
 ## Capturas de pantalla
-
+------------Modulo 1. Inicio y menú-----------
+<p>
+  <img src="capturas/login_rediseñado.jpeg" width="220" alt="Login rediseñado con logo y campos con borde" />
+  <img src="capturas/tarjetas_iconos.jpeg" width="220" alt="Menú principal con tarjetas e íconos" />
+  <img src="capturas/icono_per.jpeg" width="220" alt="Ícono personalizado de la app" />
+  <img src="capturas/encabezado.jpeg" width="220" alt="Encabezado de bienvenida en el menú" />
+</p>
 ------------Modulo 2. Captura-----------------
 <p>
   <img src="capturas/captura_tarjeta.png" width="220" alt="Diseño de tarjeta para el nombre del trayecto" />
