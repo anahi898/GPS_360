@@ -4,7 +4,7 @@ muestra en un mapa.
 ## Integrantes y módulos
 | Integrante                  | Usuario de GitHub | Módulo |
 |-----------------------------|-------------------|---|
-| (nombre)                    | @usuario          | Inicio y Menú |
+| Diego Lucas Juarez Gamboa   | 3525130295-beep        | Inicio y Menú |
 | (nombre)                    | @usuario          | Captura |
 | (nombre)                    | @usuario          | Lista de trayectos |
 | Cedric Gutiérrez Bolaños    | Ced29             | Mapa                   |
