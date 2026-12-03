@@ -38,10 +38,10 @@ muestra en un mapa.
 
 ------------Modulo 4. Mapa------------
 <p>
-  <img src="capturas/linea_con_borde.jpeg" width="220" alt="Línea de trayecto con borde" />
-  <img src="capturas/puntos_intermedios.jpeg" width="220" alt="Puntos intermedios en la ruta" />
-  <img src="capturas/panel_de_resumen.jpeg" width="220" alt="Panel de resumen sobre el mapa" />
-  <img src="capturas/barra_superior_azul.jpeg" width="220" alt="Barra superior azul con título" />
+  <img src="capturas/Línea con borde.jpeg" width="220" alt="Línea de trayecto con borde" />
+  <img src="capturas/Puntos intermedios.jpeg" width="220" alt="Puntos intermedios en la ruta" />
+  <img src="capturas/Panel de resumen.jpeg" width="220" alt="Panel de resumen sobre el mapa" />
+  <img src="capturas/Barra superior azul.jpeg" width="220" alt="Barra superior azul con título" />
 </p>
   
 
