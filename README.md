@@ -11,17 +11,18 @@ muestra en un mapa.
 | Dulce Anahi Gutiérrez Pérez | anahi898 | Bienvenida y Acerca de |
 ## Mejoras de la versión 2.0
 
-**1.Inicio y Menú**
+**1. Inicio y Menú**
 - Login rediseñado con logo y campos con borde
 - Menú principal con tarjetas e íconos
 - Ícono personalizado de la app
 - Encabezado de bienvenida en el menú
 
-**2.Captura**
+**2. Captura**
 - Formulario del nombre del trayecto en una tarjeta
 - El botón de captura cambia de color según el estado
 - Aviso de captura en curso rediseñado
 - Estado de la captura en una tarjeta destacada
+
 **3. Lista de trayectos**
 - Lista de trayectos con ícono y chip de puntos
 - Fecha legible
@@ -50,7 +51,7 @@ muestra en un mapa.
   <img src="capturas/icono_per.jpeg" width="220" alt="Ícono personalizado de la app" />
   <img src="capturas/encabezado.jpeg" width="220" alt="Encabezado de bienvenida en el menú" />
 </p>
----------------------------------
+------------Modulo 2. Captura-----------------
 
 
 
@@ -64,7 +65,7 @@ muestra en un mapa.
   <img src="capturas/Lista_Encabezado.png" width="220" alt="Encabezado de la lista" />
   <img src="capturas/Lista_Encabezado_b.png" width="220" alt="Estado de carga y lista vacía" />
 </p>
------------------------Modulo 4. Mapa--------------------- 
+-------------Modulo 4. Mapa--------------------- 
 <p>
   <img src="capturas/Barra%20superior%20azul.jpeg" width="220" alt="Barra superior azul" />
   <img src="capturas/Panel%20de%20resumen.jpeg" width="220" alt="Panel de resumen" />
@@ -77,7 +78,7 @@ muestra en un mapa.
   <img src="capturas/acerca_opcion_acerca_menu.png.jpeg" width="220" alt="Acerca de" />
   <img src="capturas/acerca_tarjetas.png.jpeg" width="220" alt="Tarjetas" />
 </p>
-----------------------------------------------
+
 
 
   
