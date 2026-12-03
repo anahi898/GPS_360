@@ -5,12 +5,18 @@ muestra en un mapa.
 | Integrante                  | Usuario de GitHub | Módulo |
 |-----------------------------|-------------------|---|
 | (nombre)                    | @usuario          | Inicio y Menú |
-| (nombre)                    | @usuario          | Captura |
+| Alexis Ojeda Arellano       | 3525130461-code   | Captura |
 | (nombre)                    | @usuario          | Lista de trayectos |
 | Cedric Gutiérrez Bolaños    | Ced29             | Mapa                   |
 | Dulce Anahi Gutiérrez Pérez | anahi898          | Bienvenida y Acerca de |
 ## Mejoras de la versión 2.0
 (Cada integrante agrega aquí sus mejoras)
+**Captura**
+- Formulario del nombre del trayecto en una tarjeta
+- El botón de captura cambia de color según el estado
+- Aviso de captura en curso rediseñado
+- Estado de la captura en una tarjeta destacada
+
 
 **Bienvenida y Acerca de**
 - Pantalla de bienvenida al abrir la app
@@ -19,6 +25,13 @@ muestra en un mapa.
 - Tarjetas con los integrantes del equipo
 ## Capturas de pantalla
 (Se agregan al final)
+------------Modulo 2. Captura------------
+<p>
+  <img src="capturas/captura_tarjeta.png" width="220" alt="Diseño de tarjeta para el nombre del trayecto" />
+  <img src="capturas/captura_boton.jpeg" width="220" alt="El botón de captura cambia de color según el estado" />
+  <img src="capturas/captura_simbolo_alerta.jpeg" width="220" alt="Simbolo alerta" />
+  <img src="capturas/captura_puntos.png" width="220" alt="Tarjeta destacada para los puntos" />
+</p>
 
 ----Modulo 5. Bienvenida y Acerca de------
 <p>
