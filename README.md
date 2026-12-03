@@ -64,11 +64,13 @@ muestra en un mapa.
   <img src="capturas/Lista_Encabezado.png" width="220" alt="Encabezado de la lista" />
   <img src="capturas/Lista_Encabezado_b.png" width="220" alt="Estado de carga y lista vacía" />
 </p>
----------------------------------------------- 
-
-
-
-
+-----------------------Modulo 4. Mapa--------------------- 
+<p>
+  <img src="capturas/Barra%20superior%20azul.jpeg" width="220" alt="Barra superior azul" />
+  <img src="capturas/Panel%20de%20resumen.jpeg" width="220" alt="Panel de resumen" />
+  <img src="capturas/Puntos%20intermedios.jpeg" width="220" alt="Puntos intermedios" />
+  <img src="capturas/L%C3%ADnea%20con%20borde.jpeg" width="220" alt="Línea con borde" />
+</p>
 ----Modulo 5. Bienvenida y Acerca de------
 <p>
   <img src="capturas/acerca_bienvenida.png.jpeg" width="220" alt="Bienvenida" />
