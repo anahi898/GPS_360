@@ -3,12 +3,12 @@ App Android que registra trayectos con GPS, los guarda en un servidor y los
 muestra en un mapa.
 ## Integrantes y módulos
 | Integrante                  | Usuario de GitHub | Módulo |
-|-----------------------------|-----------|---|
-| Diego Lucas Juarez Gamboa   | 3525130295-beep         | Inicio y Menú |
+|-----------------------------|----------|---|
+| Diego Lucas Juarez Gamboa   | 3525130295-beep       | Inicio y Menú |
 | Alexis Ojeda Arellano       | 3525130461-code | Captura |
-| (nombre)                    | @usuario  | Lista de trayectos |
-| Cedric Gutiérrez Bolaños    | Ced29     | Mapa                   |
-| Dulce Anahi Gutiérrez Pérez | anahi898  | Bienvenida y Acerca de |
+| Aylin Itzel Moreno Quiroz   |3525130008  | Lista de trayectos |
+| Cedric Gutiérrez Bolaños    | Ced29    | Mapa                   |
+| Dulce Anahi Gutiérrez Pérez | anahi898 | Bienvenida y Acerca de |
 ## Mejoras de la versión 2.0
 
 **1.Inicio y Menú**
@@ -22,6 +22,11 @@ muestra en un mapa.
 - El botón de captura cambia de color según el estado
 - Aviso de captura en curso rediseñado
 - Estado de la captura en una tarjeta destacada
+**3. Lista de trayectos**
+- Lista de trayectos con ícono y chip de puntos
+- Fecha legible
+- Encabezado de la lista
+- Estado de carga y lista vacía
 
 **4. Mapa**
 - Línea de trayecto con borde
@@ -34,7 +39,10 @@ muestra en un mapa.
 - Pantalla Acerca de con versión y descripción
 - Opción Acerca de en el menú principal
 - Tarjetas con los integrantes del equipo
+
+
 ## Capturas de pantalla
+
 ------------Modulo 1. Inicio y menú-----------
 <p>
   <img src="capturas/login_rediseñado.jpeg" width="220" alt="Login rediseñado con logo y campos con borde" />
@@ -42,23 +50,26 @@ muestra en un mapa.
   <img src="capturas/icono_per.jpeg" width="220" alt="Ícono personalizado de la app" />
   <img src="capturas/encabezado.jpeg" width="220" alt="Encabezado de bienvenida en el menú" />
 </p>
-------------Modulo 2. Captura-----------------
+---------------------------------
+
+
+
+
+
+------------Modulo 3. Lista de trayectos------
 <p>
-  <img src="capturas/captura_tarjeta.png" width="220" alt="Diseño de tarjeta para el nombre del trayecto" />
-  <img src="capturas/captura_boton.jpeg" width="220" alt="El botón de captura cambia de color según el estado" />
-  <img src="capturas/captura_simbolo_alerta.jpeg" width="220" alt="Simbolo alerta" />
-  <img src="capturas/captura_puntos.png" width="220" alt="Tarjeta destacada para los puntos" />
+  <img src="capturas/Lista_Inicio.png" width="220" alt="Inicio" />
+  <img src="capturas/Lista_Tarjetas.png" width="220" alt="Tarjetas con ícono y chip de puntos" />
+  <img src="capturas/Lista_Fecha.png" width="220" alt="Fecha legible" />
+  <img src="capturas/Lista_Encabezado.png" width="220" alt="Encabezado de la lista" />
+  <img src="capturas/Lista_Encabezado_b.png" width="220" alt="Estado de carga y lista vacía" />
 </p>
-----------------------------------------------
-------------Modulo 4. Mapa--------------------
-<p>
-  <img src="capturas/Línea con borde.jpeg" width="220" alt="Línea de trayecto con borde" />
-  <img src="capturas/Puntos intermedios.jpeg" width="220" alt="Puntos intermedios en la ruta" />
-  <img src="capturas/Panel de resumen.jpeg" width="220" alt="Panel de resumen sobre el mapa" />
-  <img src="capturas/Barra superior azul.jpeg" width="220" alt="Barra superior azul con título" />
-</p>
-----------------------------------------------
-----Modulo 5. Bienvenida y Acerca de----------
+---------------------------------------------- 
+
+
+
+
+----Modulo 5. Bienvenida y Acerca de------
 <p>
   <img src="capturas/acerca_bienvenida.png.jpeg" width="220" alt="Bienvenida" />
   <img src="capturas/acerca_opcion_acerca_menu.png.jpeg" width="220" alt="Acerca de" />
