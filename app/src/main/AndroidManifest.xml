@@ -7,6 +7,14 @@
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
+    <!-- Permisos para la captura en segundo plano (servicio en primer plano) -->
+    <!-- Permite usar un servicio en primer plano (el que muestra la notificación fija) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- Permite que ese servicio sea de tipo "location" (usa el GPS aunque la app esté minimizada) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <!-- Android 13+: sin este permiso la notificación del servicio no se muestra -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -43,6 +51,14 @@
         <activity
             android:name=".AcercaDeActivity"
             android:exported="false" />
+
+        <!-- Servicio que captura las coordenadas en segundo plano.
+             exported=false: solo esta app puede iniciarlo.
+             foregroundServiceType="location": declara que usa la ubicación (obligatorio en Android 14+). -->
+        <service
+            android:name=".CapturaService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
     </application>
 
 </manifest>
